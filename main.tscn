@@ -1,0 +1,296 @@
+[gd_scene format=3 uid="uid://cnt3o32nik8gk"]
+
+[ext_resource type="PackedScene" uid="uid://bgjnrabkg87f8" path="res://floor.tscn" id="1_1bvp3"]
+[ext_resource type="PackedScene" uid="uid://crlvn8i1y6gjo" path="res://carpet.tscn" id="1_lquwl"]
+[ext_resource type="Script" uid="uid://dxibwvpeyphp1" path="res://main.gd" id="1_yaehf"]
+[ext_resource type="PackedScene" uid="uid://cvp4re28gpg2q" path="res://player.tscn" id="2_0xm2m"]
+[ext_resource type="PackedScene" uid="uid://cxl04x3jb80et" path="res://wall.tscn" id="2_lquwl"]
+[ext_resource type="PackedScene" uid="uid://cnwm6yaf5ncba" path="res://door.tscn" id="3_4c57u"]
+[ext_resource type="PackedScene" uid="uid://by20pfcdh4pce" path="res://bed.tscn" id="3_7mycd"]
+[ext_resource type="PackedScene" uid="uid://cino8wk0nb0kv" path="res://table.tscn" id="3_272bh"]
+[ext_resource type="PackedScene" uid="uid://b6e8y3s2juio" path="res://computer.tscn" id="4_272bh"]
+[ext_resource type="PackedScene" uid="uid://c0yh6c3rcs8ho" path="res://tv.tscn" id="4_dg77c"]
+[ext_resource type="PackedScene" uid="uid://nnm7ggth7cjl" path="res://window.tscn" id="4_efxa6"]
+[ext_resource type="PackedScene" uid="uid://ffew1vrhx0ky" path="res://book.tscn" id="5_5vw27"]
+[ext_resource type="PackedScene" uid="uid://blk1lag36goxq" path="res://chair.tscn" id="6_kek77"]
+[ext_resource type="PackedScene" uid="uid://dqk73fi1i7n5q" path="res://book_shelf.tscn" id="6_ycdy4"]
+[ext_resource type="PackedScene" uid="uid://boycpv0ca2ms5" path="res://boxes.tscn" id="8_w48qg"]
+[ext_resource type="Texture2D" uid="uid://bb10x6iwg77wu" path="res://assets/DEMO_Cozy_UI_Pack_doboui/Containers/Containers/Container3.png" id="15_vivmo"]
+[ext_resource type="FontFile" uid="uid://cxlrt6oltwwkb" path="res://assets/Pixel Game.otf" id="16_2cqfq"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_16vgx"]
+size = Vector2(32, 19)
+
+[sub_resource type="Animation" id="Animation_2cqfq"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("UI/TextureRect:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1200, 355)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("UI/TextureRect/RichTextLabel:visible_ratio")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("UI/TextureRect2:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("UI/TextureRect2/RichTextLabel:visible_ratio")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("UI/TextureRect:visible")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+
+[sub_resource type="Animation" id="Animation_yaehf"]
+resource_name = "WelcomeAnimation"
+length = 0.39999999999999997
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("UI/TextureRect:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.4),
+"transitions": PackedFloat32Array(1, -2),
+"update": 0,
+"values": [Vector2(1200, 355), Vector2(800, 355)]
+}
+
+[sub_resource type="Animation" id="Animation_cegan"]
+resource_name = "gameProgress"
+length = 3.0000000000000004
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("UI/TextureRect2:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0.06666667, 3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("UI/TextureRect2/RichTextLabel:visible_ratio")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0.13333334, 2),
+"transitions": PackedFloat32Array(1, 2),
+"update": 0,
+"values": [0.0, 1.0]
+}
+
+[sub_resource type="Animation" id="Animation_074og"]
+resource_name = "typing"
+length = 3.0000000000000004
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("UI/TextureRect/RichTextLabel:visible_ratio")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 2),
+"transitions": PackedFloat32Array(1, 2),
+"update": 0,
+"values": [0.0, 1.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("UI/TextureRect:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_074og"]
+_data = {
+&"RESET": SubResource("Animation_2cqfq"),
+&"WelcomeAnimation": SubResource("Animation_yaehf"),
+&"gameProgress": SubResource("Animation_cegan"),
+&"typing": SubResource("Animation_074og")
+}
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2u12a"]
+size = Vector2(20, 80)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yaehf"]
+size = Vector2(128, 20)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_074og"]
+size = Vector2(20, 80)
+
+[node name="Main" type="Node2D" unique_id=1478748224]
+y_sort_enabled = true
+script = ExtResource("1_yaehf")
+
+[node name="Floor" parent="." unique_id=1341549595 instance=ExtResource("1_1bvp3")]
+
+[node name="Wall" parent="." unique_id=671773865 instance=ExtResource("2_lquwl")]
+
+[node name="Door" parent="." unique_id=472293401 instance=ExtResource("3_4c57u")]
+position = Vector2(75, -16)
+
+[node name="TV" parent="." unique_id=1096731729 instance=ExtResource("4_dg77c")]
+position = Vector2(40, -30)
+
+[node name="Window" parent="." unique_id=1444619100 instance=ExtResource("4_efxa6")]
+position = Vector2(100, -25)
+
+[node name="BookShelf" parent="." unique_id=207510534 instance=ExtResource("6_ycdy4")]
+position = Vector2(0, -38)
+
+[node name="Carpet" parent="." unique_id=484866055 instance=ExtResource("1_lquwl")]
+position = Vector2(0, 15)
+
+[node name="Boxes" parent="." unique_id=1519438048 instance=ExtResource("8_w48qg")]
+position = Vector2(0, 48)
+
+[node name="Table" parent="." unique_id=226515745 instance=ExtResource("3_272bh")]
+position = Vector2(0, 30)
+
+[node name="Computer" parent="Table" unique_id=1057706007 instance=ExtResource("4_272bh")]
+position = Vector2(-1, -10)
+
+[node name="Book" parent="Table" unique_id=1617919768 instance=ExtResource("5_5vw27")]
+position = Vector2(14, -10)
+
+[node name="Chair" parent="Table" unique_id=2118270010 instance=ExtResource("6_kek77")]
+position = Vector2(0, 5)
+
+[node name="ComputerArea" type="Area2D" parent="Table" unique_id=341099386]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Table/ComputerArea" unique_id=344409360]
+position = Vector2(16, 6.5)
+shape = SubResource("RectangleShape2D_16vgx")
+
+[node name="Bed" parent="." unique_id=1214378934 instance=ExtResource("3_7mycd")]
+position = Vector2(112, 0)
+
+[node name="player" parent="." unique_id=393351447 instance=ExtResource("2_0xm2m")]
+position = Vector2(105, 6)
+
+[node name="Camera2D" type="Camera2D" parent="player" unique_id=1469791480]
+zoom = Vector2(8, 8)
+
+[node name="UI" type="CanvasLayer" parent="." unique_id=364984111]
+
+[node name="TextureRect" type="TextureRect" parent="UI" unique_id=1666632130]
+offset_left = 1200.0
+offset_top = 355.0
+offset_right = 1538.004
+offset_bottom = 647.0
+texture = ExtResource("15_vivmo")
+
+[node name="RichTextLabel" type="RichTextLabel" parent="UI/TextureRect" unique_id=84260364]
+layout_mode = 0
+offset_left = 24.0
+offset_top = 29.0
+offset_right = 312.0
+offset_bottom = 249.0
+theme_override_colors/default_color = Color(0.70980394, 0.101960786, 0.61960787, 1)
+theme_override_fonts/normal_font = ExtResource("16_2cqfq")
+theme_override_fonts/bold_font = ExtResource("16_2cqfq")
+theme_override_font_sizes/bold_font_size = 48
+bbcode_enabled = true
+text = "[b]Hello, Welcome to my portfolio website."
+visible_characters = 0
+visible_ratio = 0.0
+
+[node name="TextureRect2" type="TextureRect" parent="UI" unique_id=1075855850]
+offset_left = 800.0
+offset_top = 355.0
+offset_right = 1138.004
+offset_bottom = 647.0
+texture = ExtResource("15_vivmo")
+
+[node name="RichTextLabel" type="RichTextLabel" parent="UI/TextureRect2" unique_id=943655421]
+layout_mode = 0
+offset_left = 21.0
+offset_top = 14.0
+offset_right = 261.0
+offset_bottom = 266.0
+theme_override_colors/default_color = Color(0.70980394, 0.101960786, 0.61960787, 1)
+theme_override_fonts/bold_font = ExtResource("16_2cqfq")
+theme_override_font_sizes/bold_font_size = 48
+bbcode_enabled = true
+text = "[b] This interactive game is still under progress :D"
+visible_characters = 0
+visible_ratio = 0.0
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=2019180633]
+libraries/ = SubResource("AnimationLibrary_074og")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1643015965]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=2054992014]
+position = Vector2(138, 40)
+shape = SubResource("RectangleShape2D_2u12a")
+
+[node name="StaticBody2D2" type="StaticBody2D" parent="." unique_id=1402347762]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D2" unique_id=2069311405]
+position = Vector2(64, 90)
+shape = SubResource("RectangleShape2D_yaehf")
+
+[node name="StaticBody2D3" type="StaticBody2D" parent="." unique_id=422592855]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D3" unique_id=2090370546]
+position = Vector2(-10, 40)
+shape = SubResource("RectangleShape2D_074og")
+
+[connection signal="body_entered" from="Table/ComputerArea" to="." method="_on_computer_area_body_entered"]
+[connection signal="animation_finished" from="AnimationPlayer" to="." method="_on_animation_player_animation_finished"]
